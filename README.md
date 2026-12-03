@@ -58,7 +58,7 @@ off_screen: ["Remarque & Classic Literature", "Boxing & Football", "Chess", "CS2
     </td>
     <td width="50%" valign="top">
       <p>
-        <a href="https://github.com/Atambek07?tab=repositories"><b>🛰️ NASA Space Apps Health Monitor</b></a>
+        <a href="https://github.com/Atambek07/astrocare"><b>🛰️ NASA Space Apps Health Monitor</b></a>
         <br/>
         <img src="https://img.shields.io/badge/STATUS-ACTIVE_BUILD-00F796?style=flat-square&labelColor=0D1117" alt="Status: Active" />
       </p>
@@ -68,7 +68,7 @@ off_screen: ["Remarque & Classic Literature", "Boxing & Football", "Chess", "CS2
         <img src="https://img.shields.io/badge/Telemetry-0D1117?style=flat-square&logo=databricks&logoColor=00F796" />
         <img src="https://img.shields.io/badge/NASA_Space_Apps_2026-0D1117?style=flat-square&logo=nasa&logoColor=38BDF8" />
       </p>
-      <a href="https://github.com/Atambek07?tab=repositories">
+      <a href="https://github.com/Atambek07/astrocare">
         <img src="https://img.shields.io/badge/Explore_Repository_%E2%86%92-0D1117?style=for-the-badge&logo=github&logoColor=00F796" alt="View Repo" />
       </a>
     </td>
@@ -76,7 +76,7 @@ off_screen: ["Remarque & Classic Literature", "Boxing & Football", "Chess", "CS2
   <tr>
     <td width="50%" valign="top">
       <p>
-        <a href="https://github.com/Atambek07?tab=repositories"><b>🚦 Smart Traffic Light (IoT Hardware)</b></a>
+        <a href="https://github.com/Atambek07/astl_v2.0"><b>🚦 Smart Traffic Light (IoT Hardware)</b></a>
         <br/>
         <img src="https://img.shields.io/badge/STATUS-HARDWARE_PROTOTYPE-38BDF8?style=flat-square&labelColor=0D1117" alt="Status: Prototype" />
       </p>
@@ -86,7 +86,7 @@ off_screen: ["Remarque & Classic Literature", "Boxing & Football", "Chess", "CS2
         <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00F796" />
         <img src="https://img.shields.io/badge/Embedded_Systems-0D1117?style=flat-square&logo=espressif&logoColor=38BDF8" />
       </p>
-      <a href="https://github.com/Atambek07?tab=repositories">
+      <a href="https://github.com/Atambek07/astl_v2.0">
         <img src="https://img.shields.io/badge/Explore_Repository_%E2%86%92-0D1117?style=for-the-badge&logo=github&logoColor=00F796" alt="View Repo" />
       </a>
     </td>
@@ -110,9 +110,9 @@ off_screen: ["Remarque & Classic Literature", "Boxing & Football", "Chess", "CS2
   <tr>
     <td colspan="2" valign="top">
       <p>
-        <a href="https://github.com/Atambek07?tab=repositories"><b>⚙️ Enterprise Backend &amp; REST APIs (Java Spring Boot &amp; Django REST)</b></a>
+        <a href="https://github.com/Atambek07/JAVA_LAB_4"><b>⚙️ Enterprise Backend &amp; REST APIs (Java Spring Boot &amp; Django REST)</b></a>
         <br/>
-        <img src="https://img.shields.io/badge/STATUS-PRODUCTION_READY-38BDF8?style=flat-square&labelColor=0D1117" alt="Status: Production Ready" />
+        <img src="https://img.shields.io/badge/STATUS-UNIVERSITY_PROJECT-38BDF8?style=flat-square&labelColor=0D1117" alt="Status: University project" />
       </p>
       <p>Production-grade backend architectures featuring <b>Java Spring Boot</b> (Spring Data JPA, optimistic locking, dynamic Specifications, MockMvc integration tests) and <b>Django REST Framework</b> with automated OpenAPI/Swagger documentation.</p>
       <p>
