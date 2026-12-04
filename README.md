@@ -3,13 +3,12 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2800&pause=1000&color=00F796&center=true&vCenter=true&width=680&lines=Building+Resilient+Backends+with+Java+Spring+Boot+%26+Python;Deploying+24%2F7+Autonomous+AI+Agents+on+Oracle+Cloud;Bridging+Software+%26+Hardware+with+Raspberry+Pi+%26+Linux;NASA+Space+Apps+2026+%26+Hackathon+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2800&pause=1000&color=00F796&center=true&vCenter=true&width=680&lines=Building+Resilient+Backends+with+Java+Spring+Boot+%26+Python;Deploying+24%2F7+Autonomous+AI+Agents+on+Oracle+Cloud;Bridging+Software+%26+Hardware+with+Raspberry+Pi+%26+Linux;Hackathon+Builder" alt="Typing SVG" />
 </p>
 
 <div align="center">
   <a href="https://t.me/kurbanbekovich0"><img src="https://img.shields.io/badge/Telegram-@kurbanbekovich0-0D1117?style=for-the-badge&logo=telegram&logoColor=00F796" alt="Telegram" /></a>
   <a href="https://instagram.com/kurbanbekovich1_"><img src="https://img.shields.io/badge/Instagram-kurbanbekovich1__-0D1117?style=for-the-badge&logo=instagram&logoColor=00F796" alt="Instagram" /></a>
-  <a href="https://wa.me/996500577509"><img src="https://img.shields.io/badge/WhatsApp-Message-0D1117?style=for-the-badge&logo=whatsapp&logoColor=00F796" alt="WhatsApp" /></a>
   <a href="mailto:atambek165@gmail.com"><img src="https://img.shields.io/badge/Email-atambek165%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=00F796" alt="Email" /></a>
 </div>
 
